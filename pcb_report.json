@@ -1,0 +1,70 @@
+{
+  "facility": "ChipForge PCB Manufacturing",
+  "orders": [
+    {
+      "order_id": "PCB-00001",
+      "customer": "Apex Robotics",
+      "material": "FR4",
+      "layers": 4,
+      "qty": 50,
+      "area_cm2": 102.0,
+      "fab_cost": 17.952,
+      "bom_cost": 7.878,
+      "total": 1404.51,
+      "status": "complete",
+      "created_at": "2026-05-12T23:07:56.677284"
+    },
+    {
+      "order_id": "PCB-00002",
+      "customer": "RF Dynamics LLC",
+      "material": "Rogers",
+      "layers": 2,
+      "qty": 20,
+      "area_cm2": 24.0,
+      "fab_cost": 11.76,
+      "bom_cost": 11.9,
+      "total": 514.6,
+      "status": "complete",
+      "created_at": "2026-05-12T23:07:56.677286"
+    },
+    {
+      "order_id": "PCB-00003",
+      "customer": "Self Proto Lab",
+      "material": "FR4",
+      "layers": 2,
+      "qty": 5,
+      "area_cm2": 80.0,
+      "fab_cost": 8.96,
+      "bom_cost": 1.42,
+      "total": 56.44,
+      "status": "complete",
+      "created_at": "2026-05-12T23:07:56.677288"
+    },
+    {
+      "order_id": "PCB-00004",
+      "customer": "WearableCo",
+      "material": "Polyimide",
+      "layers": 2,
+      "qty": 100,
+      "area_cm2": 24.0,
+      "fab_cost": 9.408,
+      "bom_cost": 3.472,
+      "total": 1400.7,
+      "status": "failed",
+      "created_at": "2026-05-12T23:07:56.677290"
+    },
+    {
+      "order_id": "PCB-00006",
+      "customer": "BrightLight Solutions",
+      "material": "Aluminum",
+      "layers": 1,
+      "qty": 200,
+      "area_cm2": 80.0,
+      "fab_cost": 9.6,
+      "bom_cost": 6.3,
+      "total": 3458.25,
+      "status": "complete",
+      "created_at": "2026-05-12T23:07:56.677294"
+    }
+  ]
+}
